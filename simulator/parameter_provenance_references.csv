@@ -1,0 +1,30 @@
+id,reference
+SEBRO2022,"Sebro R. Statistical estimation of deltoid subcutaneous fat pad thickness: implications for needle length for vaccination. Sci Rep 2022 (386 patients; men 9.6 mm, women 15.5 mm; regression Model 2). https://pmc.ncbi.nlm.nih.gov/articles/PMC8776900"
+POLAND1997,Poland GA et al. Determination of deltoid fat pad thickness: implications for needle length in adult immunization. JAMA 1997. https://pubmed.ncbi.nlm.nih.gov/9169899/
+THAI2023,"Deltoid MRI study, 509 shoulders. Front Immunol 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10757374/"
+LAURENT2007,Laurent A et al. Echographic measurement of skin thickness in adults by high frequency ultrasound. Vaccine 2007;25(34):6423-6430. https://doi.org/10.1016/j.vaccine.2007.05.046
+IM5MM,"Needle length for intramuscular deltoid injection, 5 mm minimum muscle penetration. https://pmc.ncbi.nlm.nih.gov/articles/PMC4223174/"
+VANGERWEN2012,"van Gerwen DJ, Dankelman J, van den Dobbelsteen JJ. Needle-tissue interaction forces: a survey of experimental data. Med Eng Phys 2012. https://www.sciencedirect.com/science/article/abs/pii/S1350453312000938"
+OKAMURA2004,"Okamura AM, Simone C, O'Leary MD. Force modeling for needle insertion into soft tissue. IEEE Trans Biomed Eng 2004;51(10). https://www.researchgate.net/publication/8225839"
+KHADEM2016,"Khadem M, Rossa C, Sloboda RS, Usmani N, Tavakoli M. Mechanics of tissue cutting during needle insertion in biological tissue. IEEE RA-L 2016. https://www.biomechatronics.ca/publications/publies/RAL2016_3.pdf"
+FUKUSHIMA2014,"Fukushima Y, Naemura K. Estimation of the friction force during the needle insertion using the disturbance observer and the recursive least square. ROBOMECH J 2014. https://robomechjournal.springeropen.com/articles/10.1186/s40648-014-0014-7"
+SUTURE2016,Experiment study on puncture force between MIS suture needle and soft tissue. 2016. https://www.sciencedirect.com/science/article/pii/S2405451816300101
+ETASR2023,"Investigation of the penetration force of disposable sterile needles (ISO 7864 test, 18G to 31G). Eng Technol Appl Sci Res 2023. https://mail.etasr.com/index.php/ETASR/article/download/5459/2982"
+LAYERFORCE,"Average puncture force by tissue: skin 6.0 N, subcutaneous fat 2.0 N, muscle 4.4 N, as quoted on the ResearchGate page for 'Modeling the behavior of human body tissues on penetration'. Only the ratios are used. Trace the primary source before publishing. https://www.researchgate.net/publication/323339081"
+ACOUSTIC_A,"Speed of sound, density and impedance of skin, fat, muscle. https://pmc.ncbi.nlm.nih.gov/articles/PMC5126009"
+ACOUSTIC_B,"Attenuation of skin, fat, muscle (Np/m/MHz), Table 3. https://pmc.ncbi.nlm.nih.gov/articles/PMC4521448/table/Tab3"
+ACOUSTIC_C,Tissue acoustic property table (cross-check). https://arxiv.org/pdf/2210.02446
+GAUGE,"Needle gauge chart, 23G: OD 0.6414 mm, ID 0.337 mm. https://www.ciamedical.com/23-gauge-needles"
+ISO7864,"ISO 7864 needle tube length tolerance, 25 to 39 mm nominal: +1.5 / -2.5 mm (as tabulated by Sol-Millennium). https://www.ciamedical.com/sol-millennium-medical-112310-case-sol-m-hypodermic-needle-23g-1-1000-case"
+BEVEL,"Hypodermic needle, 12 degree regular medical point. https://www.fishersci.com/shop/products/cadence-science-hypodermic-needles-3/14825F"
+ADS1256,"TI ADS1256 datasheet SBAS288, input-referred noise tables. https://www.ti.com/lit/SBAS288"
+DYMH103,DYMH-103 miniature load cell specification. https://ksensors.co.kr/en/product/daysensor-dymh-103-miniature-load-cell
+AMT102,"Same Sky (CUI) AMT10 series datasheet: 48 to 2048 PPR, accuracy 0.25 degrees. https://www.sameskydevices.com/product/motion-and-control/rotary-encoders/incremental/modular/amt102-v"
+PIC0RICK,"pic0rick specifications: 60 Msps 10-bit ADC, AD8331 7.5 to 55.5 dB, +/-25 V pulser. http://un0rick.cc/pic0rick and https://certification.oshwa.org/fr000023.html"
+C109,"Evident (Olympus) Centrascan C109-RM contact transducer: 5 MHz, 0.5 in element (catalog value, check the test sheet shipped with the unit)."
+XARM5,UFactory xArm 5 technical specifications: repeatability +/-0.1 mm. https://docs.xarm.ufactory.cc/8.technical_specifications.html
+STAGE,"NEMA 11 T6 lead-screw stage, AliExpress item 3256813165833311 and matching seller listings: 50 mm stroke, 2 mm lead option, 1.8 degree step, 0.07 N.m, 1 kg vertical load, screw precision 0.1 mm."
+TMC2209,BigTreeTech TMC2209 V1.3 driver: up to 256 microsteps.
+PETG,"Prusament PETG technical data sheet: tensile modulus 1.5 +/- 0.1 GPa (printed, horizontal). https://www.3dprintergear.com.au/assets/files/technical-data-sheet%20(1).pdf"
+HELIOS,"LUCID Helios2+ ToF camera: accuracy +/-4 mm (1250 mm mode), precision 1.0 mm at 0.5 m. https://thinklucid.com/product/helios2plus-time-of-flight-tof-ip67-3d-camera/"
+CAD,"Team CTRL needle carriage CAD rev 2 (cad/build_carriage.py, config/carriage_geometry.yaml)."

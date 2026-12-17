@@ -1,0 +1,371 @@
+{
+ "dataset": {
+  "insertions": 900,
+  "phantoms": 60,
+  "per_phantom": 15,
+  "boundary_mean": 17.690095888888887,
+  "boundary_min": 7.0838,
+  "boundary_max": 32.02,
+  "fat_min": 4.898,
+  "fat_max": 30.609,
+  "echo_missed": 20,
+  "error_mean": -3.0972106955555563,
+  "error_median": -2.67825,
+  "error_sd": 2.707779852944163,
+  "n_features_t1": 13,
+  "n_features_t2": 15,
+  "features_t1": [
+   "rule_est_mm",
+   "snr",
+   "missed",
+   "scans",
+   "gap_est_mm",
+   "echo1_mm",
+   "echo1_amp",
+   "echo2_mm",
+   "echo2_amp",
+   "echo3_mm",
+   "echo3_amp",
+   "echo4_mm",
+   "echo4_amp"
+  ],
+  "features_t2": [
+   "rule_est_mm",
+   "snr",
+   "missed",
+   "peak_N",
+   "final_N",
+   "dwell_N",
+   "n_drops",
+   "max_drop_N",
+   "first_drop_mm",
+   "travel_after_contact_mm",
+   "travel_after_last_drop_mm",
+   "contact_minus_gap_mm",
+   "commanded_travel_mm",
+   "planned_depth_mm",
+   "gap_est_mm"
+  ]
+ },
+ "task1": {
+  "rule": {
+   "MAE": 1.2561244444444446,
+   "RMSE": 2.9360852736708223,
+   "R2": 0.7827436071726308,
+   "within_0p5": 0.2288888888888889,
+   "within_1": 0.7588888888888888,
+   "n": 900
+  },
+  "linear_echo": {
+   "MAE": 1.1945757474550123,
+   "RMSE": 2.792850698591014,
+   "R2": 0.8034239182640008,
+   "within_0p5": 0.3788888888888889,
+   "within_1": 0.6977777777777778,
+   "n": 900
+  },
+  "linear_all": {
+   "MAE": 1.2198244106242024,
+   "RMSE": 2.4636161810653427,
+   "R2": 0.8470387828492723,
+   "within_0p5": 0.37,
+   "within_1": 0.6455555555555555,
+   "n": 900
+  },
+  "forest": {
+   "MAE": 0.5863344982889737,
+   "RMSE": 1.7306876785796381,
+   "R2": 0.9245129178666587,
+   "within_0p5": 0.8,
+   "within_1": 0.8588888888888889,
+   "n": 900
+  }
+ },
+ "task2": {
+  "as_designed": {
+   "MAE": 3.1034728155555555,
+   "RMSE": 4.113974456006508,
+   "R2": -1.3083224555460795,
+   "within_0p5": 0.0077777777777777776,
+   "within_1": 0.016666666666666666,
+   "n": 900
+  },
+  "offset": {
+   "MAE": 0.8837977488888888,
+   "RMSE": 2.7397856012319317,
+   "R2": -0.023779555776345385,
+   "within_0p5": 0.6633333333333333,
+   "within_1": 0.8811111111111111,
+   "n": 900
+  },
+  "linear": {
+   "MAE": 0.9419981397908647,
+   "RMSE": 2.1325510788840507,
+   "R2": 0.37974227881665634,
+   "within_0p5": 0.47555555555555556,
+   "within_1": 0.7477777777777778,
+   "n": 900
+  },
+  "tree": {
+   "MAE": 0.7408888377777778,
+   "RMSE": 2.140977986519493,
+   "R2": 0.3748306200075492,
+   "within_0p5": 0.71,
+   "within_1": 0.88,
+   "n": 900
+  },
+  "forest": {
+   "MAE": 0.5606849306541682,
+   "RMSE": 1.5887493056068756,
+   "R2": 0.6557419992160575,
+   "within_0p5": 0.8222222222222222,
+   "within_1": 0.9088888888888889,
+   "n": 900
+  }
+ },
+ "task2_corrected_within_1": {
+  "as_designed": 0.016666666666666666,
+  "offset": 0.8811111111111111,
+  "linear": 0.7477777777777778,
+  "tree": 0.88,
+  "forest": 0.9088888888888889
+ },
+ "hyperparameters": [
+  {
+   "fold": 0,
+   "task": 1,
+   "ridge_alpha": 0.001,
+   "max_depth": 10.0,
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "fold": 0,
+   "task": 2,
+   "ridge_alpha": 1000.0,
+   "max_depth": null,
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  {
+   "fold": 1,
+   "task": 1,
+   "ridge_alpha": 1.0,
+   "max_depth": null,
+   "max_features": 0.6,
+   "min_samples_leaf": 3
+  },
+  {
+   "fold": 1,
+   "task": 2,
+   "ridge_alpha": 1000.0,
+   "max_depth": null,
+   "max_features": 0.6,
+   "min_samples_leaf": 1
+  },
+  {
+   "fold": 2,
+   "task": 1,
+   "ridge_alpha": 0.001,
+   "max_depth": null,
+   "max_features": 1.0,
+   "min_samples_leaf": 3
+  },
+  {
+   "fold": 2,
+   "task": 2,
+   "ridge_alpha": 1000.0,
+   "max_depth": null,
+   "max_features": 0.33,
+   "min_samples_leaf": 1
+  },
+  {
+   "fold": 3,
+   "task": 1,
+   "ridge_alpha": 0.001,
+   "max_depth": null,
+   "max_features": 0.6,
+   "min_samples_leaf": 3
+  },
+  {
+   "fold": 3,
+   "task": 2,
+   "ridge_alpha": 1000.0,
+   "max_depth": null,
+   "max_features": 1.0,
+   "min_samples_leaf": 10
+  },
+  {
+   "fold": 4,
+   "task": 1,
+   "ridge_alpha": 0.31622776601683794,
+   "max_depth": 10.0,
+   "max_features": 0.6,
+   "min_samples_leaf": 3
+  },
+  {
+   "fold": 4,
+   "task": 2,
+   "ridge_alpha": 1000.0,
+   "max_depth": null,
+   "max_features": 0.6,
+   "min_samples_leaf": 3
+  }
+ ],
+ "task2_permutation_importance_mm": {
+  "dwell_N": 0.4541,
+  "contact_minus_gap_mm": 0.0942,
+  "final_N": 0.0769,
+  "travel_after_last_drop_mm": 0.0694,
+  "snr": 0.0409,
+  "first_drop_mm": 0.0403,
+  "travel_after_contact_mm": 0.026,
+  "missed": 0.0193,
+  "commanded_travel_mm": 0.0171,
+  "rule_est_mm": 0.0118,
+  "planned_depth_mm": 0.0114,
+  "peak_N": 0.005,
+  "n_drops": 0.0001,
+  "gap_est_mm": -0.0016,
+  "max_drop_N": -0.0017
+ },
+ "linear_echo_fit": {
+  "slope": 0.8614762718710999,
+  "intercept": 2.267174542758246
+ },
+ "error_analysis": {
+  "mae_found": {
+   "rule": 1.1237170454545455,
+   "forest": 0.5184485670264494
+  },
+  "mae_missed": {
+   "rule": 7.082050000000001,
+   "forest": 3.5733154738400486
+  },
+  "missed_share_of_rows": 0.022222222222222223,
+  "missed_share_of_forest_error": 0.13542953853389553
+ },
+ "echo_found_by_fat": {
+  "<10": 1.0,
+  "10-15": 0.9818840579710145,
+  "15-20": 0.9676113360323887,
+  "20-25": 0.96875,
+  "25+": 0.96
+ },
+ "subgroups": {
+  "M lean": {
+   "n": 120,
+   "rule": 0.9461891666666667,
+   "forest": 0.8485025877868636,
+   "echo_found": 1.0,
+   "fat_mean": 6.861713333333333
+  },
+  "M overweight": {
+   "n": 135,
+   "rule": 0.8440007407407407,
+   "forest": 0.5451983073177753,
+   "echo_found": 0.9851851851851852,
+   "fat_mean": 10.53482
+  },
+  "M obese_1": {
+   "n": 60,
+   "rule": 0.7361200000000003,
+   "forest": 0.328421546797724,
+   "echo_found": 1.0,
+   "fat_mean": 13.116150000000001
+  },
+  "M obese_2": {
+   "n": 135,
+   "rule": 0.9718518518518517,
+   "forest": 0.16465451441593715,
+   "echo_found": 0.9629629629629629,
+   "fat_mean": 17.647629629629627
+  },
+  "F lean": {
+   "n": 120,
+   "rule": 0.7190416666666669,
+   "forest": 0.42177099440838717,
+   "echo_found": 0.975,
+   "fat_mean": 11.8304
+  },
+  "F overweight": {
+   "n": 120,
+   "rule": 1.4746875000000002,
+   "forest": 0.3288897172559132,
+   "echo_found": 0.975,
+   "fat_mean": 17.410183333333332
+  },
+  "F obese_1": {
+   "n": 105,
+   "rule": 1.5018257142857143,
+   "forest": 0.31993152333412905,
+   "echo_found": 0.9904761904761905,
+   "fat_mean": 21.866114285714286
+  },
+  "F obese_2": {
+   "n": 105,
+   "rule": 2.9211695238095237,
+   "forest": 1.7778401793708432,
+   "echo_found": 0.9428571428571428,
+   "fat_mean": 27.350495238095238
+  }
+ },
+ "tree_depth2_task2": "|--- dwell_N <= 0.24\n|   |--- travel_after_contact_mm <= 18.56\n|   |   |--- value: [-16.70]\n|   |--- travel_after_contact_mm >  18.56\n|   |   |--- value: [-10.33]\n|--- dwell_N >  0.24\n|   |--- rule_est_mm <= 31.79\n|   |   |--- value: [-2.59]\n|   |--- rule_est_mm >  31.79\n|   |   |--- value: [-4.13]\n",
+ "learning_curve_t1": {
+  "6": {
+   "forest": 1.8574141148148156,
+   "linear": 1.8403521436658203,
+   "rule": 1.2561244444444446
+  },
+  "12": {
+   "forest": 1.4141745943209876,
+   "linear": 1.2876066633408563,
+   "rule": 1.2561244444444446
+  },
+  "24": {
+   "forest": 0.9607616419753083,
+   "linear": 1.2576606308365819,
+   "rule": 1.2561244444444446
+  },
+  "36": {
+   "forest": 0.6698343733333322,
+   "linear": 1.206769453766218,
+   "rule": 1.2561244444444446
+  },
+  "48": {
+   "forest": 0.6080294540740727,
+   "linear": 1.2200938832739836,
+   "rule": 1.2561244444444446
+  }
+ },
+ "noise_sweep": {
+  "0.5": {
+   "t1_forest": 0.9181770062046538,
+   "t1_rule": 0.6742173333333334,
+   "t2_forest": 0.17796930322446172,
+   "t2_offset": 0.3142985333333334,
+   "echo_found": 1.0
+  },
+  "1": {
+   "t1_forest": 0.7141377687855239,
+   "t1_rule": 1.7803676666666668,
+   "t2_forest": 0.7589507697297748,
+   "t2_offset": 1.4802261333333333,
+   "echo_found": 0.9133333333333333
+  },
+  "2": {
+   "t1_forest": 4.2641342488408815,
+   "t1_rule": 5.3153603333333335,
+   "t2_forest": 3.4655806799200053,
+   "t2_offset": 4.942431155,
+   "echo_found": 0.38333333333333336
+  },
+  "4": {
+   "t1_forest": 7.917171877147354,
+   "t1_rule": 6.8361790000000004,
+   "t2_forest": 6.668058820544349,
+   "t2_offset": 6.778998796666667,
+   "echo_found": 0.09
+  }
+ }
+}

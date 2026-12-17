@@ -1,0 +1,17 @@
+{
+ "us.noise_rms": 0.0004,
+ "adc.noise_uV_rms": 0.1825,
+ "force.vibration_N_rms": 0.001,
+ "arm.repeatability_mm": 0.05,
+ "arm.probe_align_sd_deg": 0.15,
+ "camera.site_xy_sd_mm": 0.5,
+ "standoff.thickness_tol_mm": 0.25,
+ "stage.backlash_mm": 0.025,
+ "needle.length_sd_mm": 0.15,
+ "tissue.site_cv": 0.075,
+ "tissue.cut_fluct_cv": 0.04,
+ "acoustic.c_batch_sd_frac": 0.0025,
+ "phantom.interface_tilt_sd_deg": 0.15,
+ "phantom.cast_sd_fat_mm": 0.25,
+ "phantom.cast_sd_skin_mm": 0.1
+}

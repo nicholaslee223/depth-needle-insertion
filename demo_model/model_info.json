@@ -1,0 +1,77 @@
+{
+ "features_task1": [
+  "rule_est_mm",
+  "snr",
+  "missed",
+  "scans",
+  "gap_est_mm",
+  "echo1_mm",
+  "echo1_amp",
+  "echo2_mm",
+  "echo2_amp",
+  "echo3_mm",
+  "echo3_amp",
+  "echo4_mm",
+  "echo4_amp"
+ ],
+ "features_task2": [
+  "rule_est_mm",
+  "snr",
+  "missed",
+  "peak_N",
+  "final_N",
+  "dwell_N",
+  "n_drops",
+  "max_drop_N",
+  "first_drop_mm",
+  "travel_after_contact_mm",
+  "travel_after_last_drop_mm",
+  "contact_minus_gap_mm",
+  "commanded_travel_mm",
+  "planned_depth_mm",
+  "gap_est_mm"
+ ],
+ "medians_task1": {
+  "rule_est_mm": 16.9205,
+  "snr": 8.18405,
+  "missed": 0.0,
+  "scans": 1.0,
+  "gap_est_mm": 11.99,
+  "echo1_mm": 16.946416666666664,
+  "echo1_amp": -1.1340808635677095,
+  "echo2_mm": 10.112493243243243,
+  "echo2_amp": -1.4368803698592811,
+  "echo3_mm": 10.25365990990991,
+  "echo3_amp": -1.4771859042916788,
+  "echo4_mm": 10.253833333333333,
+  "echo4_amp": -1.501052348010198
+ },
+ "medians_task2": {
+  "rule_est_mm": 16.9205,
+  "snr": 8.18405,
+  "missed": 0.0,
+  "peak_N": 0.8232145524024963,
+  "final_N": 0.45970793245141384,
+  "dwell_N": 0.3677221143245697,
+  "n_drops": 3.0,
+  "max_drop_N": 0.36710034489631665,
+  "first_drop_mm": 4.7353515625,
+  "travel_after_contact_mm": 21.6588134765625,
+  "travel_after_last_drop_mm": 0.04638671875,
+  "contact_minus_gap_mm": 0.2608085937500002,
+  "commanded_travel_mm": 33.9055,
+  "planned_depth_mm": 21.9205,
+  "gap_est_mm": 11.99
+ },
+ "params_task1": {
+  "max_depth": null,
+  "max_features": 1.0,
+  "min_samples_leaf": 3
+ },
+ "params_task2": {
+  "max_depth": null,
+  "max_features": 1.0,
+  "min_samples_leaf": 3
+ },
+ "trained_on": "900 insertions, 60 phantoms"
+}
